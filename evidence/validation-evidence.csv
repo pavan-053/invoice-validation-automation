@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal Input,Accepted; total=220.00,Accepted; total=220.00,PASS,Executed using validation_script.py
+T02,Missing Quantity,Rejected; quantity is missing or empty,Rejected; quantity is missing or empty,PASS,Executed using validation_script.py
+T03,Zero Quantity,Rejected; Quantity must be greater than zero,Rejected; Quantity must be greater than zero,PASS,Executed using validation_script.py

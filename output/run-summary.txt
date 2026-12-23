@@ -1,0 +1,4 @@
+Invoice Validation Completed!
+Valid invoices: 160
+Rejected invoices: 0
+Validation tests passed: 3/3
